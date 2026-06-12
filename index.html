@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Bot</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"  />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Smart Bot <i class="fa-solid fa-robot"></i></h3>
+    <button class="new-chat">+ New Chat</button>
+    <ul class="chat-list">
+      <li class="active">Learn ML</li>
+      <li>Learn Django</li>
+      <li>Learn HTML,CSS</li>
+    </ul>
+  </aside>
+
+  <!-- Main Chat -->
+  <main class="chat-area">
+    <div class="chat-header">
+      <span>Smart Bot</span>
+    </div>
+
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message">
+        <p>Hello! How can I help you today?</p>
+      </div>
+
+      <!-- Typing Indicator -->
+      <div class="typing-indicator" id="typing">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+
+    <div class="input-area">
+      <label class="upload-btn">
+          <i class="fa-solid fa-camera"></i>
+        <input type="file" id="imageInput" accept="image/*">
+      </label>
+
+      <input type="text" id="userInput" placeholder="Ask anything..." />
+      <button onclick="sendMessage()" id="sendBtn"><i class="fa-regular fa-paper-plane"></i></button>
+    </div>
+  </main>
+
+</div>
+
+
+<script src="script.js"></script>
+<script src="knowledge.js"></script>
+
+</body>
+</html>
